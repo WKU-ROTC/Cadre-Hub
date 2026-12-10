@@ -1,5 +1,5 @@
 # WKU ROTC Cadre Hub
 
-Public layout preview with an Academic Advising subpage based on official public WKU references. Not official policy and not a system of record.
+Public preview with six cadre role pages, a Systems & How-To library, and Academic Advising. Role checklists are not official assignments. Sources and limits are noted on the pages.
 
-Open `index.html` locally. For GitHub Pages, the site source is the root of `main`. The public package is `index.html`, `advising.html`, `red-towel.png`, `README.md`, and `CONTRIBUTING.md` only.
+Open `index.html` locally. GitHub Pages publishes from the root of `main`. Keep internal instructions, records and source evidence outside this repository.
